@@ -1,0 +1,7 @@
+EmployeeID,Department,Status,Action
+1,Engineering,Joined,Trained
+2,Engineering,Exited,Promoted
+3,HR,Joined,Trained
+4,Sales,Exited,
+5,Engineering,Joined,
+6,HR,Exited,Promoted
